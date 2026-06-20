@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Form</title>
+    <style>
+        .feedback-btn{
+            position:fixed;
+            bottom:20px;
+            right:20px;
+            padding:10px 20px;
+            background:blue;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        .form-box{
+            display:none;
+            position:fixed;
+            bottom:70px;
+            right:20px;
+            width:250px;
+            padding:15px;
+            border:1px solid #ccc;
+            background:white;
+        }
+
+        textarea,input{
+            width:100%;
+            margin:5px 0;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Welcome to Our Website</h2>
+
+<div class="form-box" id="feedback">
+    <h3>Feedback</h3>
+    <input type="text" placeholder="Your Name">
+    <textarea placeholder="Enter Feedback"></textarea>
+    <button>Submit</button>
+</div>
+
+<button class="feedback-btn"
+onclick="document.getElementById('feedback').style.display='block'">
+Feedback
+</button>
+
+</body>
+</html>

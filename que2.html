@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Table to Card View</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        /* Mobile View */
+        @media screen and (max-width: 600px) {
+
+            table,
+            thead,
+            tbody,
+            th,
+            td,
+            tr {
+                display: block;
+            }
+
+            thead {
+                display: none;
+            }
+
+            tr {
+                margin-bottom: 15px;
+                border: 1px solid #ccc;
+                padding: 10px;
+                border-radius: 8px;
+                background: #f9f9f9;
+            }
+
+            td {
+                border: none;
+                position: relative;
+                padding-left: 50%;
+            }
+
+            td:before {
+                position: absolute;
+                left: 10px;
+                font-weight: bold;
+            }
+
+            td:nth-child(1):before {
+                content: "ID";
+            }
+
+            td:nth-child(2):before {
+                content: "Name";
+            }
+
+            td:nth-child(3):before {
+                content: "Course";
+            }
+
+            td:nth-child(4):before {
+                content: "Marks";
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Responsive Table Design</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Rahul</td>
+                <td>Java</td>
+                <td>85</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Priya</td>
+                <td>Python</td>
+                <td>90</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Amit</td>
+                <td>HTML/CSS</td>
+                <td>88</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
